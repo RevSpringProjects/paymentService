@@ -6,11 +6,9 @@
 
     <!-- Payment Method Beans -->
     <bean id="creditCard" class="com.revature.CreditCardPayment"/>
-    
     <bean id="paypal" class="com.revature.PayPalPayment"/>
 
     <!-- Payment Service Beans -->
-    
     <bean id="creditCardPaymentService" class="com.revature.PaymentService">
         <constructor-arg ref="creditCard"/>
     </bean>
@@ -18,6 +16,5 @@
     <bean id="paypalPaymentService" class="com.revature.PaymentService">
         <constructor-arg ref="paypal"/>
     </bean>
-    
 
 </beans>

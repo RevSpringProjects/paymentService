@@ -11,7 +11,7 @@ public class PaymentService {
 
     public boolean processPayment(double amount) {
 
-        system.println("Processing payment using " + paymentMethod.getPaymentMethodName());
+        System.out.println("Processing payment using " + paymentMethod.getPaymentMethodName());
         return paymentMethod.processPayment(amount);
 
     }

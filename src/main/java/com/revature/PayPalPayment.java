@@ -1,6 +1,6 @@
 package com.revature;
 
-public class PayPalPayment implements PaymentService {
+public class PayPalPayment implements PaymentMethod {
     @Override
     public boolean processPayment(double amount) {
         return true;
